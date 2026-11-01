@@ -6056,6 +6056,46 @@ Some good qualities, one off taste.
 
 Not bad! A touch stiff in mouth, but some sweetness. **6.2? Or significantly lower?**
 
-## Tropical, Z, 6.2 @ 211ºF, 12.5g/250g Day 10, Score:
+## Tropical, Z, 6.2 @ 211ºF, 12.5g/250g Day 10, Score: 4
 
 Starting to lose personality.
+
+## XO, Z, 6.2 @ 211ºF, 12.5g/250g Day 11, Score: 5
+
+Very good
+
+## Catimor, Z, 6.2 @ 211ºF, 12.5g/250g Day 11, Score: 5
+
+The best cup I've had of this coffee so far. Delicately perched between tea notes and green apple, and with good plumpness reminiscient of mejorado, though not quite as sugary sweet.
+
+## Tropical, Z, 6.2 @ 211ºF, 12.5g/250g Day 12, Score: 5
+
+Dark and vague in opening sips. Very good overall as cools, though!
+
+## Azul, Z, 6.25 @ 211ºF, 12.5g/250g Day 12, Score: 4
+
+## XO, Z, 6.225 @ 211ºF, 12.5g/250g Day 12, Score: N/A
+
+## Catimor, Z, 6.3 @ 211ºF, 12.5g/250g Day 13, Score: 3
+
+Tricky. This is obviously not quite the sweet spot, but it has heft and sweetness in the cooldown. Not much brightness or acidity. I _think_ it's overextracted, so **6.35**
+
+## Tropical, Z, 6.35 @ 211ºF, 12.5g/250g Day 13, Score: 3
+
+Losing the explosive personality this coffee usually has. Either the coffee has shifted, or I'm underextracting. **6.25**
+
+## Azul, Z, 6.3 @ 211ºF, 12.5g/250g Day 14, Score: 5
+
+Heavily perfumed, and continues to be so and very sweet in cooldown. Although there is a chance the flavors are just barely "buried", the effect is extremely decadent.
+
+## XO, Z, 6.3 @ 211ºF, 12.5g/250g Day 14, Score: 5
+
+Same as Azul, but even better. Heavy, perfumy, sweet, over the top. I think this is what the coffee is supposed to be.
+
+## Catimor, Z, 6.3 @ 211ºF, 12.5g/250g Day 14, Score: 4
+
+Good sweetness and fullness in mouth, but not quite as flavorful as it could be. Very clean, though, and some lovely texture.
+
+## Tropical, Z, 6.325 @ 211ºF, 12.5g/250g Day 14, Score: 4
+
+Transparent, glass-like first sip. Bright and shrill but barely watery. **6.3**
