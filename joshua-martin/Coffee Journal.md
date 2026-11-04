@@ -6099,3 +6099,31 @@ Good sweetness and fullness in mouth, but not quite as flavorful as it could be.
 ## Tropical, Z, 6.325 @ 211ºF, 12.5g/250g Day 14, Score: 4
 
 Transparent, glass-like first sip. Bright and shrill but barely watery. **6.3**
+
+## Azul, Z, 6.4 @ 211ºF, 12.5g/250g Day 16, Score: 4
+
+Good, flavorful, but a little far off or muted and small.
+
+## XO, Z, 6.45 @ 211ºF, 12.5g/250g Day 16, Score: 5
+
+Amazing. YES!
+
+## Catimor, Z, 6.45 @ 211ºF, 12.5g/250g Day 16, Score: 5
+
+Also very good.
+
+## Azul, Z, 6.45 @ 211ºF, 12.5g/250g Day 16, Score: 5
+
+Soft first sip or two. Pomegranate kind of warmth to acidity. Lovely through the end!
+
+## Tropical, Z, 6.525 @ 211ºF, 12.5g/250g Day 17, Score: 4
+
+Great, if not a touch small.
+
+## XO, Z, 6.525 @ 211ºF, 12.5g/250g Day 17, Score: 5
+
+Accidentally poured only ~180g. Extremely flavorful and vivid, including rum vanilla quality.
+
+## Catimor, Z, 6.55 @ 211ºF, 12.5g/250g Day 17, Score: 4
+
+Good, a touch small and cocoa-forward. Good sweetness.
