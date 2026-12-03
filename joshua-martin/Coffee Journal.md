@@ -6127,3 +6127,281 @@ Accidentally poured only ~180g. Extremely flavorful and vivid, including rum van
 ## Catimor, Z, 6.55 @ 211ºF, 12.5g/250g Day 17, Score: 4
 
 Good, a touch small and cocoa-forward. Good sweetness.
+
+## Tropical, Z, 6.6 @ 211ºF, 12.5g/250g Day 18, Score: 4
+
+Good, but small. No defects. **6.55?**
+
+## Azul, Z, 6.55 @ 211ºF, 12.5g/250g Day 18, Score: 4
+
+Initially a bit small but perfumy, then in last third grows explosively. I don't know if this is the sweet spot, but the ending says this had a lot of material to work with.
+
+## XO, Z, 6.55 @ 211ºF, 12.5g/250g Day 18, Score: 5
+
+Really good.
+
+## Tropical, Z, 6.6 @ 211ºF, 12.5g/250g Day 19, Score: 3
+
+Small, a bit flat, but no defects.
+
+## Azul, Z, 6.7 @ 211ºF, 12.5g/250g Day 19, Score: 3
+
+Also small, somewhat vague/nutty at times, and a tiny puckery acidity.
+
+## XO, Z, 6.6 @ 211ºF, 12.5g/250g Day 19, Score: 5
+
+First sip or two very small, then becomes very dark and intense perfumy acidity.
+
+## Catimor, Z, 6.65 @ 211ºF, 12.5g/250g Day 20, Score: 4
+
+## Tropical, Z, 6.7 @ 211ºF, 12.5g/250g Day 20, Score: 4
+
+Wasn't paying a lot of attention to this or the previous cup, but enjoyable.
+
+## Azul, Z, 6.7 @ 211ºF, 12.5g/250g Day 20, Score: 4
+
+Not bad. Definitely an improvement on yesterday.
+
+## XO, Z, 6.7 @ 211ºF, 12.5g/250g Day 21, Score: 5
+
+Smaller but sweet and mellow and rounded through last sip.
+
+## Catimor, Z, 6.7 @ 211ºF, 12.5g/250g Day 21, Score: 3
+
+Somewhat flat and dusty overall.
+
+## Tropical, Z, 7 @ 211ºF, 12.5g/250g Day 21, Score: 4
+
+Much more open, not necessarily explosive. Open, transparent, sweet, glassy through cooldown. We've reclaimed authenticity, now we just need the perfumy volume back.
+
+## Azul, Z, 6.9 @ 211ºF, 12.5g/250g Day 21, Score: 4
+
+Not bad!
+
+## XO, Z, 7.05 @ 211ºF, 12.5g/250g Day 23, Score: 4
+
+Small, puckery, very colorful flavors. **6.7**
+
+## Tropical, Z, 7 @ 211ºF, 12.5g/250g Day 23, Score: 3
+
+Small, far away, toyish, but not vibrant flavors.
+
+## Catimor, Z, 7.1 @ 211ºF, 12.5g/250g Day 23, Score: 4
+
+Small, somewhat sweet, but pretty good.
+
+## Azul, Z, 7.1 @ 211ºF, 12.5g/250g Day 23, Score: 4
+
+All things considered, quite good.
+
+## XO, Z, 7.2 @ 211ºF, 12.5g/250g Day 24, Score: 5
+
+A small but powerful cup. Highly memorable if slightly puckery acidity, though mostly supported by sweetness throughout. Exciting from start to finish.
+
+## Catimor, Z, 7.2 @ 211ºF, 12.5g/250g Day 24, Score: 4
+
+Could use more sweetness, but not bad. Open, somewhat herbal and cocoa-like. Not as much acidity.
+
+## Tropical, Z, 7.2 @ 211ºF, 12.5g/250g Day 24, Score: 5
+
+Glassy, somewhat watery. Bright. Becomes more colorful in cooldown, wow. Almost like raspberry. This could be the sweet spot, but I feel like we need more volume and instant gratification in the cup.
+
+## Azul, Z, 7.15 @ 211ºF, 12.5g/250g Day 24, Score: 5
+
+Overall very good.
+
+## XO, Z, 7.2 @ 211ºF, 12.5g/250g Day 25, Score: 4
+
+Quite good, a touch muted. **7.25 and higher**
+
+## Catimor, Z, 7.2 @ 211ºF, 12.5g/250g Day 25, Score: 4
+
+Some sweetness and depth, and grows a bit in cooldown. Still, not the most open or acidic cup it could be.
+
+## Tropical, Z, 7.25 @ 211ºF, 12.5g/250g Day 25, Score: N/A
+
+## Azul, Z, 7.3 @ 211ºF, 12.5g/250g Day 26, Score: 4
+
+Not bad! Initially watery, then toyishly acidic + sharp bright sweetness. Not fully committed.
+
+## XO, Z, 7.35 @ 211ºF, 12.5g/250g Day 26, Score: 5
+
+Exciting, pointy acidity with great sweetness, though a touch puckery. The volume on this is pretty great.
+
+## Catimor, Z, 7.5 @ 211ºF, 12.5g/250g Day 27, Score: 2
+
+First 2/3 both open and tasteless and nutty. In cooldown, the flavors pop more and even a touch of sweetness, but overall underextracted.
+
+## Tropical, Z, 7.4 @ 211ºF, 12.5g/250g Day 27, Score: 5
+
+Small but sweet and glassy and toyish. Lovely from start to finish.
+
+## Azul, Z, 7.45 @ 211ºF, 12.5g/250g Day 27, Score: 5
+
+Big and open. Not quite as developed flavors as they could be. Still, very pristine and loose and open in cooldown. Excellent last sip. I think I prefer **7.4**.
+
+## XO, Z, 7.45 @ 211ºF, 12.5g/250g Day 28, Score: 5
+
+## Catimor, Z, 7.45 @ 211ºF, 12.5g/250g Day 28, Score: 4
+
+Not quite as flavorful initially as I'd like, but grows in interest through cooldown.
+
+## Tropical, Z, 7.45 @ 211ºF, 12.5g/250g Day 28, Score: 5
+
+## Azul, Z, 7.5 @ 211ºF, 12.5g/250g Day 29, Score: 3
+
+Initially okay, then becomes dull and almost flavorless by the end, though no obvious defects or texture issues. **7.55 and higher**
+
+## XO, Z, 7.55 @ 211ºF, 12.5g/250g Day 29, Score: N/A
+
+## Catimor, Z, 7.6 @ 211ºF, 12.5g/250g Day 30, Score: 3
+
+Watery, empty, dull.
+
+## Tropical, Z, 7.65 @ 211ºF, 12.5g/250g Day 30, Score: 3
+
+Far off and watery, but has some flavor integrity. **7.55? 7.7 and higher?**
+
+## Gallardo, Z, 6 @ 211ºF, 12.5g/250g Day 8, Score: 3
+
+Not bad, not defined flavors. Somewhat nutty and herbal and fresh overall. Texture and focus in the ballpark.
+
+## Estrella, Z, 6.2 @ 211ºF, 12.5g/250g Day 8, Score: 3
+
+Distinct but diluted berry-like pointed acidity. Thin/watery, but honest. **6.1**
+
+## Ortega, Z, 6.1 @ 211ºF, 12.5g/250g Day 8, Score: 4
+
+Slightly watery, but surprisingly distinct berry flavor.
+
+## Azul, Z, 7.65 @ 211ºF, 12.5g/250g Day 32, Score: 3
+
+Dull, somewhat filling.
+
+## XO, Z, 7.8 @ 211ºF, 12.5g/250g Day 32, Score: 5
+
+Surprisingly vibrant and pungent. Lovely!
+
+## Tropical/Azul/XO/Catimor, Z, 7.8 @ 211ºF, 13.7g/250g Day 32, Score: 5
+
+Absolutely lovely.
+
+## Karumikui, Z, 6.2 @ 211ºF, 12.5g/250g Day 10, Score: 4.5
+
+This has so many great qualities: some punchy acidity and some sweetness. However, it wasn't the most enjoyable until the last third, and perhaps could be focused in even more. **6.1 or 6.3**
+
+## Estrella, Z, 6.1 @ 211ºF, 12.5g/250g Day 10, Score: 4
+
+Flavor is moving toward the back of the sip and sweetness is a bit less discernable. More herbal/nutty/fresh roast like. More texture. Berry pointiness is not quite as defined as before.
+
+## Gallardo, Z, 6.3 @ 211ºF, 12.5g/250g Day 10, Score: 5
+
+Open, nutty, jammy tone. Good cooldown, glossy, somewhat toyish.
+
+## Ortega, Z, 6.4 @ 211ºF, 12.5g/250g Day 11, Score: 2
+
+Flavorless initially, then green/nutty/vague and somewhat chalk-like in texture through cooldown.
+
+## Karumikui, Z, 6.3 @ 211ºF, 12.5g/250g Day 11, Score: 4
+
+So close, but a touch noisy/vague rather than completely melded and focused. **6.25?**
+
+## Estrella, Z, 6.25 @ 211ºF, 12.5g/250g Day 11, Score: 4.5
+
+So close, and even focused/melded. However, I'm surprised I'm not getting the noticeable purple berry pointiness. **6.2 or 6.35**
+
+## Gallardo, Z, 6.2 @ 211ºF, 12.5g/250g Day 11, Score: 4.5
+
+Lovely texture, sweetness, and mostly present acidity. However, it could still be more exciting and flavorful. Nothing here suggests we are overextracting, so keep experimenting with finer? **6.1**
+
+## Ortega, Z, 6.2 @ 211ºF, 12.5g/250g Day 12, Score: 3
+
+Sweet, textured, but not much flavor or acidity.
+
+## Karumikui, Z, 6.4 @ 211ºF, 12.5g/250g Day 12, Score: 4
+
+Really open, filling, and good overall. Not as acidic as it could be, but the volume and slight roughness in mouth make the result ambiguous. **6.5? 6.3?**
+
+## Estrella, Z, 6.6 @ 211ºF, 12.5g/250g Day 14, Score: 4
+
+Not bad! Big, open, loose, just not as much distinct flavor as it should have.
+
+## Gallardo, Z, 6.6 @ 211ºF, 12.5g/250g Day 16, Score: 4
+
+Pretty good! Excellent texture, some crisp qualities, but I wish the acidity and flavor was more overt.
+
+## Ortega, Z, 6.25 @ 211ºF, 12.5g/250g Day 16, Score: 4
+
+Thicker, big, voluminous, structured, slightly rubbing, stiff, but promising. I'm getting some flavors, though they show up in the latter end of sip.
+
+## Pajoy, Z, 6.75 @ 211ºF, 12.5g/250g Day 16, Score: 4
+
+Surprisingly open and flavorful! This feels like the right direction to be going. There was a sharp citric and definite flavor profile here.
+
+## Karumikui, Z, 7 @ 211ºF, 12.5g/250g Day 17, Score: 4.5
+
+Really, really vibrant and sparkly acidity, perhaps even puckery at times. I feel like the volume on this could be more obvious.
+
+## Estrella, Z, 7.25 @ 211ºF, 12.5g/250g Day 17, Score: 4
+
+Soft, rounded, acidic, but lacking structure and focus to flavor. Could be a Kenyan coffee, for all I know. **7.1**
+
+## Gallardo, Z, 7.1 @ 211ºF, 12.5g/250g Day 17, Score: 4
+
+Not bad! There is a definite jammy note that I associate with great Mexican coffees. However, it's small, toyish, and a bit far off in the distance. I want more focus on it. **7? 6.9?**
+
+## Pajoy, Z, 6.9 @ 211ºF, 12.5g/250g Day 17, Score: 4.5
+
+Big, wall-like profile, with herbal and citric character very consistent with a pink bourbon. Continues to be big, but not becoming more distinct or focused. This is so close though. Slightly scratchy/drying in mouth. Flavors are so close to coming into focus in the last few sips, just not quite.
+
+## Ortega, Z, 7.1 @ 211ºF, 12.5g/250g Day 18, Score: 4.5
+
+Really good nuance, while still barely holding back from an easy, melded flavor. So close.
+
+## Karumikui, Z, 7.05 @ 211ºF, 12.5g/250g Day 18, Score: 4
+
+Good, but sweet and slightly dull perhaps?
+
+## Estrella, Z, 7.15 @ 211ºF, 12.5g/250g Day 18, Score: N/A
+
+Don't remember precisely, but it was good!
+
+## Gallardo, Z, 7.15 @ 211ºF, 12.5g/250g Day 19, Score: 5
+
+Suddenly clear, bright, warbling acidity somewhere between berry and strawberry jam. Lovely to the end!
+
+## Ortega, Z, 7.15 @ 211ºF, 12.5g/250g Day 19, Score: 5
+
+One of the few times I've been able to dial in a washed Sidra. This has an absolutely lovely purple berry flavor, elegant and at times having the sharpness of raspberry. A touch delicate, which makes me wonder if bumping the ratio a touch may offset how coarse we have to go for this pristine profile?
+
+## Karumikui, Z, 7.15 @ 211ºF, 15g/250g Day 19, Score: 4.5
+
+The added texture and intensity is very nice, although it didn't immediately increase perceived acidity. Raw Kenyan brightness not completely here. **7.2?**
+
+## Estrella, Z, 7.15 @ 211ºF, 15g/250g Day 19, Score: 4.5
+
+Intense, somewhat dark and pointed like berry, but surprisingly not as obviously bright or acidic or clear for the increased ratio. Great structure in last few sips and a good berry finish. A lovely last sip, though I still wonder if this can be brighter. **7.2?**
+
+## Gallardo, Z, 7.3 @ 211ºF, 12.5g/250g Day 21, Score: 4
+
+Good, but not completely focused in. **7.35 or 7.25.**
+
+## Pajoy, Z, 7.25 @ 211ºF, 12.5g/250g Day 21, Score: 4
+
+Some good acidic punch, even a little scratchy. Not quite as open or explosive as I'd like. **7.35?**
+
+## Ortega, Z, 7.35 @ 211ºF, 12.5g/250g Day 21, Score: 4.5
+
+Lovely growing openness. Just barely out of focus, but big and pointy and transparent.
+
+## Karumikui, Z, 7.3 @ 211ºF, 12.5g/250g Day 21, Score: N/A
+
+## Estrella, Z, 7.35 @ 211ºF, 12.5g/250g Day 22, Score: 4
+
+## Pajoy, Z, 7.35 @ 211ºF, 12.5g/250g Day 22, Score: 3
+
+Herbal, stiff, tight and slightly scratchy. Not as good as it could be.
+
+## Ortega, Z, 7.4 @ 211ºF, 12.5g/250g Day 22, Score: 4
+
+Fairly good: big, acidic, open. Should we go even coarser? **7.45?**
