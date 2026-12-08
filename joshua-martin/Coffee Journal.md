@@ -6405,3 +6405,55 @@ Herbal, stiff, tight and slightly scratchy. Not as good as it could be.
 ## Ortega, Z, 7.4 @ 211ºF, 12.5g/250g Day 22, Score: 4
 
 Fairly good: big, acidic, open. Should we go even coarser? **7.45?**
+
+## Karumikui, Z, 7.55 @ 211ºF, 12.5g/250g Day 24, Score: 4.5
+
+Good, big, slightly puckery, not perfectly dialed in.
+
+## Estrella, Z, 7.6 @ 211ºF, 12.5g/250g Day 24, Score: 4
+
+Big, open, puckery, raspy/scratchy. **7.5?**
+
+## Pajoy, Z, 7.5 @ 211ºF, 12.5g/250g Day 24, Score: 5?
+
+Soft and present first sip, with plenty of pink bourbon citric qualities in flavor and finish. Wow. Second half really opens up but is substantial. It is possible that **7.525** may open this up even more, but so far this has lovely hold/texture/openness/structure. The structure is indeed the main attraction.
+
+## Gallardo, Z, 7.525 @ 211ºF, 12.5g/250g Day 24, Score: 4.5
+
+Tasty, open, not quite as obvious as it could be, but still very structured through cooldown.
+
+## Karumikui, Z, 7.5 @ 211ºF, 12.5g/250g Day 25, Score: 5
+
+Surprisingly integrated, exciting, and flavorful! I wonder if this runs a touch finer than other coffees.
+
+## Ortega, Z, 7.5 @ 211ºF, 12.5g/250g Day 25, Score: 4
+
+So close but flavor is just barely muffled. **7.55 or 7.6?**
+
+## Estrella, Z, 7.55 @ 211ºF, 12.5g/250g Day 25, Score: 4.5
+
+Surprisingly integrated and sweet and structured through end. I do wonder if this can be more acidic.
+
+## Gallardo, Z, 7.6 @ 211ºF, 12.5g/250g Day 25, Score: 4
+
+Sweet, plump, acidity here but not entirely. **7.55?**
+
+## Pajoy, Z, 7.65 @ 211ºF, 12.5g/250g Day 26, Score: 4.5
+
+Excellent structure. I wish the flavors were a bit more explicit.
+
+## Ortega, Z, 7.6 @ 211ºF, 12.5g/250g Day 26, Score: 4.5
+
+Great structure again. So close. But barely missing out on explicit acidity.
+
+## Karumikui, Z, 7.7 @ 211ºF, 12.5g/250g Day 26, Score: 4.5
+
+Big, loose, reddish, not focused in on flavor. More of a surrounding "vibe". Zero tightness, and slightly citric bite to sip and finish.
+
+## Estrella, Z, 7.8 @ 211ºF, 12.5g/250g Day 28, Score: 4
+
+Good, lovely texture, but not quite acidic enough.
+
+## Gallardo, Z, 7.8 @ 211ºF, 12.5g/250g Day 28, Score: 3
+
+Slightly more puckery at times, but still not betraying full blown tasting notes. Texture is light, whipped.
