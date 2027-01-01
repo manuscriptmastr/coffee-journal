@@ -6454,6 +6454,245 @@ Big, loose, reddish, not focused in on flavor. More of a surrounding "vibe". Zer
 
 Good, lovely texture, but not quite acidic enough.
 
-## Gallardo, Z, 7.8 @ 211ºF, 12.5g/250g Day 28, Score: 3
+## Gallardo, Z, 7.9 @ 211ºF, 12.5g/250g Day 28, Score: 3
 
 Slightly more puckery at times, but still not betraying full blown tasting notes. Texture is light, whipped.
+
+## Pajoy, Z, 7.75 @ 211ºF, 12.5g/250g Day 28, Score: 5
+
+Surprisingly defined flavors in first few sips. Great floral definition. One of the best cups I've had of this! Complex.
+
+## Ortega, Z, 7.85 @ 211ºF, 12.5g/250g Day 30, Score: 4.5
+
+Excellent structure and somewhat winey flavors. I would give this a 5, but I still think this must be capable of more acidic flavors.
+
+## Karumikui, Z, 7.9 @ 211ºF, 12.5g/250g Day 30, Score: 4
+
+More acidic, more unbalanced, tight/scratchy, on edge. **7.85 or even a touch finer?**
+
+## Estrella, Z, 7.85 @ 211ºF, 12.5g/250g Day 30, Score: 4.5
+
+Barely thin in opening sips. Good sweetness and structure. Barely in need of more acidity.
+
+## Gallardo, Z, 7.9 @ 211ºF, 12.5g/250g Day 31, Score: 4
+
+Lovely structure and sweetness, but small and not exactly highlighting flavors.
+
+## Pajoy, Z, 7.95 @ 211ºF, 12.5g/250g Day 31, Score: 5
+
+Wow. This coffee was interesting in every sip. Citric florality, reminding me of honeysuckle, I think? The acidity is harder to characterize: generally on the citrus side of things (more lemon-like than orange or lime), but also I did get some of the sugary + thick character of cherry, though without the darker quality you would associate with a regular cherry. Therefore, the white cherry descriptor makes some sense. The last few sips are glossy, even, and mouthfilling. Lovely!
+
+## Ortega, Z, 7.95 @ 211ºF, 12.5g/250g Day 31, Score: 5
+
+Lovely structure and — yes! — berry sharpness present in both sip and finish (roof of mouth specifically).
+
+## Kaumikui, Z, 7.95 @ 211ºF, 12.5g/250g Day 31, Score: 5
+
+Lovely, lovely. This has fantastic structure and keeps it through the entire cup.
+
+## Estrella, Z, 8 @ 211ºF, 12.5g/250g Day 32, Score: 4
+
+Good, but lacking clear acidity. Structured.
+
+## Gallardo, Z, 8.05 @ 211ºF, 12.5g/250g Day 32, Score: 4.5
+
+Quite good.
+
+## Pajoy, Z, 8.05 @ 211ºF, 12.5g/250g Day 32, Score: 5
+
+Lovely! Great complexity and florality.
+
+## Ortega, Z, 8.05 @ 211ºF, 12.5g/250g Day 32, Score: 4.5
+
+A touch watery, but very close. **8.025 or 8**
+
+## Karumikui, Z, 8.1 @ 211ºF, 12.5g/250g Day 33, Score: 5
+
+Amazing throughout cup.
+
+## Estrella, Z, 8.1 @ 211ºF, 12.5g/250g Day 33, Score: 5
+
+Very good!
+
+## Gallardo, Z, 8.25 @ 211ºF, 12.5g/250g Day 35, Score: 4.5
+
+## Pajoy, Z, 8.3 @ 211ºF, 12.5g/250g Day 35, Score: 5
+
+Loose, liquid, citrus-forward. Quite good!
+
+## Ortega, Z, 8.3 @ 211ºF, 12.5g/250g Day 35, Score: 5?
+
+I think this was quite good?
+
+## Karumikui, Z, 8.4 @ 211ºF, 12.5g/250g Day 36, Score: 4
+
+Lovely looseness and acidity, missing some structure and sweetness.
+
+## Estrella, Z, 8.35 @ 211ºF, 12.5g/250g Day 36, Score: 4
+
+Good, but not perfect. Karumikui was a little better and more honest.
+
+## Gallardo, Z, 8.4 @ 211ºF, 12.5g/250g Day 36, Score: 3
+
+Not particularly amazing.
+
+## Pajoy, Z, 8.5 @ 211ºF, 12.5g/250g Day 37, Score: 3
+
+Nutty, not great.
+
+## Ortega, Z, 8.45 @ 211ºF, 12.5g/250g Day 37, Score: 4
+
+Much closer. **8.425 or 8.4?**
+
+## Karumikui, Z, 8.4 @ 211ºF, 12.5g/250g Day 37, Score: 4
+
+Pretty good. Good sweetness.
+
+## Estrella, Z, 8.5 @ 211ºF, 12.5g/250g Day 38, Score: N/A
+
+<!-- Comandante C40 because this is so coarse -->
+## Gallardo, Z, 34.0 @ 211ºF, 12.5g/250g Day 39, Score: 4
+
+Surprisingly good! Sweet fruit profile, a touch thin. There is astringency here, dunno if that is just me forgetting what a conical profile tastes like. I think we can get better, but this is a great baseline.
+
+## Pajoy, Z, 33.5 @ 211ºF, 12.5g/250g Day 39, Score: 3
+
+Some good floral honeysuckle notes, great texture and sweetness, missing acidic brightness and more astringent. Seems to be going in the wrong direction?
+
+## Ortega, Z, 34.5 @ 211ºF, 12.5g/250g Day 39, Score: 4.5
+
+Ooh, nice and open first sip. Delicate texture, berry bite at end. Airy. Good cooldown, if not quite as full of flavor as unimodal can pull off.
+
+## Karumikui, Z, 34.5 @ 211ºF, 12.5g/250g Day 39, Score: 4
+
+It's good! I meant to do 35.0 but never adjusted the setting.
+
+## Estrella, Z, 35.0 @ 211ºF, 12.5g/250g Day 40, Score: 4.5
+
+Really close! A touch on the acidic/puckery side, but transparent, good sweetness. Lovely!
+
+## Gallardo, Z, 35.0 @ 211ºF, 12.5g/250g Day 40, Score: 4
+
+Good, a touch watery though structured. Full in mouth.
+
+## Pajoy, Z, 34.5 @ 211ºF, 12.5g/250g Day 40, Score: 5
+
+Initial sips a touch more floral/honeyed than acidic, but as the cup cools the flavors open up wonderfully. Definitely will want to do 35.0 tomorrow, but today this is lovely.
+
+## Ortega, Z, 35.0 @ 211ºF, 12.5g/250g Day 41, Score: 4.5
+
+Quite lovely overall. This may be the sweet spot due to the great structure. I just somewhat expected the flavors to be stronger.
+
+## Karumikui, Z, 35.0 @ 211ºF, 12.5g/250g Day 41, Score: 3
+
+Pretty dull and thick, almost no acidity. **35.5**
+
+## Estrella, Z, 35.5 @ 211ºF, 12.5g/250g Day 41, Score: 4
+
+Not exactly the knockout cup I expected, but the texture and structure and openness is good. Acidity not fully present. There is however a good structured glassy quality to the cup.
+
+## Gallardo, Z, 36.0 @ 211ºF, 12.5g/250g Day 42, Score: 4
+
+Not bad! A little watery, but good though airy structure.
+
+## Ortega, Z, 35.5 @ 211ºF, 12.5g/250g Day 42, Score: 4.5
+
+Not bad!
+
+## Pajoy, Z, 36.0 @ 211ºF, 12.5g/250g Day 43, Score: 4.5
+
+Barely on the 'flimsy' side, but excellent openness, looseness, volume, etc. Acidity is more like a Kenyan coffee than the tasting notes I've gotten from this before, which makes me wonder if **35.5** could have worked today?
+
+## Karumikui, Z, 35.5 @ 211ºF, 12.5g/250g Day 43, Score: 4.5
+
+Surprisingly good. A touch smaller in volume, but more melded and cohesive.
+
+## Gallardo, Z, 35.5 @ 211ºF, 12.5g/250g Day 43, Score: 4.5
+
+Really good, but a touch tight/muted while being acidic and slightly small.
+
+## Estrella, Z, 36.0 @ 211ºF, 12.5g/250g Day 43, Score: 4
+
+A touch watery and far off, but good citrus qualities as cools. Good texture.
+
+## Ortega, Z, 36.0 @ 211ºF, 12.5g/250g Day 44, Score: 4
+
+Pretty good.
+
+## Pajoy, Z, 36.5 @ 211ºF, 12.5g/250g Day 44, Score: 4.5
+
+Good!
+
+## Karumikui, Z, 37.0 @ 211ºF, 12.5g/250g Day 45, Score: 5
+
+Lovely. Clear, crystal-like, with excellent acidity and looseness.
+
+## Gallardo, Z, 37.0 @ 211ºF, 12.5g/250g Day 45, Score: 5
+
+Absolutely lovely. Bright, sparkling, balanced, though a bit delicate.
+
+## Estrella, Z, 37.5 @ 211ºF, 12.5g/250g Day 46, Score: 4
+
+Overall good, clear, transparent.
+
+## Ortega, Z, 37.5 @ 211ºF, 12.5g/250g Day 46, Score: 4
+
+Good, but weak and watery yet big. **37.0**?
+
+## Pajoy, Z, 37.0 @ 211ºF, 12.5g/250g Day 46, Score: 4.5
+
+Lovely! Last day for this.
+
+## Karumikui, Z, 37.5 @ 211ºF, 12.5g/250g Day 47, Score: 5
+
+Lovely!
+
+## Blend, Z, 37.5 @ 211ºF, 12.5g/250g Day 47, Score: 5
+
+## Bermudez, Z, 7 @ 211ºF, 12.5g/250g Day 17, Score: 3
+
+Neither good nor bad, simply loose, open, and in need of structure and more flavor clarity.
+
+## Bermudez, Z, 6.8 @ 211ºF, 12.5g/250g Day 17, Score: 2
+
+I think this is worse. Rubbing, more spice-dominant, plump, and less genuine flavor.
+
+## Bermudez, Z, 6.9 @ 211ºF, 12.5g/250g Day 17, Score: 4.5
+
+Quite good. Don't remember too well.
+
+## Bermudez, Z, 7 @ 211ºF, 12.5g/250g Day 18, Score: 4.5
+
+Very good. A touch watery at times, but grows in cooldown. This may be the sweet spot, but a tiny adjustment might make a noticeable difference.
+
+## Bermudez, Z, 7.1 @ 211ºF, 12.5g/250g Day 18, Score: 3
+
+Okay, then falls apart in latter half. Definitely 6.9->7 has been the winner in these coarser experiments.
+
+## Bermudez, Z, 6.95 @ 211ºF, 12.5g/250g Day 18, Score: 5
+
+Very nice! Congealed, clean, a sticky finish.
+
+## Bermudez, Z, 7 @ 211ºF, 12.5g/250g Day 19, Score: 4.5
+
+Very good, not quite as flavorful as it could be, but an excellent cooldown.
+
+## Bermudez, Z, 7.05 @ 211ºF, 12.5g/250g Day 19, Score: 4
+
+A little more watery, a little sharper, a little thinner/wispier in first third. Scratchy/powdery mouthfeel. Cooldown is noticeably frail, thin, slightly acidic, and noticeably rough in mouth.
+
+## Bermudez, Z, 7.1 @ 211ºF, 12.5g/250g Day 19, Score: 4.5
+
+Surprisingly open and balanced. A slight herbality or nuttiness. Smooth, almost limp, body, but generally loose and big. Notably better than 7.05, but I don't know if it was better than 7.
+
+## Bermudez, Z, 7.05 @ 211ºF, 12.5g/250g Day 20, Score: 4.5
+
+Good texture and flavors, but with one or two offtastes and not as big as I want it to be.
+
+## Bermudez, Z, 7.1 @ 211ºF, 12.5g/250g Day 20, Score: 4
+
+First third nutty again (like 7.05 yesterday). Not bad, but not much better.
+
+## Bermudez, Z, 7 @ 211ºF, 12.5g/250g Day 20, Score: 4.5
+
+Good.
